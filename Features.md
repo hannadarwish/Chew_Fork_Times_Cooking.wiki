@@ -9,13 +9,14 @@ CA Times Cooking, a NYT Cooking clone, is a recipe website where users can brows
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (view recipe details, save recipes, write notes, upvote notes)
 
-### 3. Notes (06/19, 2 days)
+### 3. Recipe Details (06/19, 2 days)
+  + Display detailed information for each recipe, including ingredients, measurements, and preparation steps.
+  + Include relevant metadata like cooking time, difficulty level, and user ratings.
+
+### 4. Recipe Notes and Ratings (06/21, 2 days)
   + Logged in users can view, add, and edit "notes" to recipes
   + Notes are displayed for each recipe
-
-### 4. Upvotes (06/21, 2 days)
-  + Logged in users can upvote the most helpful notes.
-  + The like count is displayed for each note.
+  + Logged in users can rate recipes out of 5 stars
 
 ### 5. Saved Recipes (06/23, 1 day)
   + Users have a private dashboard of saved recipes, their "Recipe Box"
