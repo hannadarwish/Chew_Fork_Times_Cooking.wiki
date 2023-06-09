@@ -4,5 +4,5 @@ Welcome to the CATimes-Cooking wiki!
 
 [CA Times Cooking Live]()
 
-+ [Feature List](feature-list)
-+ [Schema](schema)
++ [Features](https://github.com/hannadarwish/CATimes-Cooking/wiki/Features)
++ [Schema]
