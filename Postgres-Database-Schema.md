@@ -2,16 +2,14 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 
-+ index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many saved_recipes`
-+ `has_many notes`
++ `belongs_to notes`
 + `has_many ratings`
 
 ## `recipes`
@@ -39,7 +37,7 @@
 + `recipe_id` references `recipes`
 + `author_id` references `users`
 + index on `author_id`
-+ `belongs_to author`
++ `has_one author`
 + `belongs_to recipe`
 
 ## `ratings`
