@@ -1,8 +1,8 @@
-Welcome to the CATimes-Cooking wiki!
+Welcome to the Chew Fork Times Cooking wiki!
 
-# CA Times Cooking Design Documents
+# Chew Fork Times Cooking Design Documents
 
-[CA Times Cooking Live]()
+[Chew Fork Times Cooking Live]()
 
 + [Features](https://github.com/hannadarwish/CATimes-Cooking/wiki/Features)
 + [Schema](https://github.com/hannadarwish/CATimes-Cooking/wiki/Postgres-Database-Schema)
