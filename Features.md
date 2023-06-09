@@ -1,6 +1,6 @@
 #  Feature List
 
-CA Times Cooking, a NYT Cooking clone, is a recipe website where users can browse and search for recipes, save recipes, and write notes / reviews for recipes. 
+Chew Fork Times Cooking, a NYT Cooking clone, is a recipe website where users can browse and search for recipes, save recipes, and write notes / reviews for recipes. 
 
 ### 1. Hosting (06/16/2023)
 
