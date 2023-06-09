@@ -7,22 +7,21 @@ CA Times Cooking, a NYT Cooking clone, is a recipe website where users can brows
 ### 2. New account creation, login, and guest/demo login (06/17, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (view recipe details, save recipes, write notes)
+  + Users can't use certain features without logging in (view recipe details, save recipes, write notes, upvote notes)
 
-### 3. Chirps (04/06, 2 days)
-  + Logged in users can create chirps
-  + Users can view a list chirps
-  + Logged in users can edit existing chirps
+### 3. Notes (06/19, 2 days)
+  + Logged in users can view, add, and edit "notes" to recipes
+  + Notes are displayed for each recipe
 
-### 4. Likes (04/10, 2 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+### 4. Upvotes (06/21, 2 days)
+  + Logged in users can upvote the most helpful notes.
+  + The like count is displayed for each note.
 
-### 5. Dashboard and Profile (04/11, 1 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+### 5. Saved Recipes (06/23, 1 day)
+  + Users have a private dashboard of saved recipes, their "Recipe Box"
+  + Users can search their saved recipes
 
-### 6. Search Users (04/12, 1 day)
-  + Users can search for other users through text to see that user's profile
+### 6. Search Recipes (06/24, 1 day)
+  + Users can search for recipes from the home page or within their Recipe Box
 
-### 7. Production README (04/13, 0.5 days)
+### 7. Production README (06/25, 0.5 days)
