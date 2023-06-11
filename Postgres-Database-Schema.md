@@ -33,8 +33,6 @@
 | `body`               | text      | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `reviewer_name`      | string    | not null                       |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
 
 + `recipe_id` references `recipes`
 + `author_id` references `users`
