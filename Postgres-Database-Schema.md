@@ -18,11 +18,12 @@
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null, indexed, unique |
 | `cooking_time`    | string    | not null                  |
+| `description`     | text      | not null                  |
+| `ingredients`     | text      | not null                  |
+| `preparation`     | text      | not null                  |
 | `difficulty`      | string    | not null                  |
-| `user_rating_avg` | float     | not null                  |
 
 + `has_many notes`
-+ `has_many ratings`
   
 ## `notes`
 | column name          | data type | details                        |
@@ -31,6 +32,7 @@
 | `recipe_id`          | integer   | not null, indexed, foreign key |
 | `body`               | text      | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
+| `reviewer_name`      | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
