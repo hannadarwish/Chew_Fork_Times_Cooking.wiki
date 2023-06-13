@@ -19,8 +19,9 @@
 + `GET /api/recipes/:id` - returns recipe
 
 ### `notes`
-+ `POST /api/note` - create a note
-+ `DELETE /api/note/:id` - remove a note
++ `POST /api/notes` - create a note
++ `PATCH /api/notes/:id` - edit a note
++ `DELETE /api/notes/:id` - remove a note
 
 ### `ratings`
 + `POST /api/ratings` - rate a recipe
@@ -28,4 +29,5 @@
 
 ### `saved_recipes`
 + `GET /api/saved_recipes` - returns all saved recipes
++ `POST /api/saved_recipes/:id` - save a recipe
 + `DELETE /api/saved_recipes/:id` - remove a saved recipe
