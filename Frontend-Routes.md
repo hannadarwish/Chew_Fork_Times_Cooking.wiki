@@ -3,7 +3,7 @@
   + `Homepage / RecipeIndex`
 + `/:recipeId`
   + `RecipeShow`
-  + `NotesPost
+  + `NotesPost`
   + `NotesIndex`
 + `/recipe-box`
   + `SavedRecipesIndex`
