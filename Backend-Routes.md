@@ -24,7 +24,7 @@
 
 ### `ratings`
 + `POST /api/ratings` - rate a recipe
-+ `DELETE /api/ratings/:id` - clear a rating
++ `DELETE /api/ratings` - clear a rating
 
 ### `saved_recipes`
 + `GET /api/saved_recipes` - returns all saved recipes
