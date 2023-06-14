@@ -31,6 +31,7 @@
       1: {
         id: 1,
         name: "Chorizo Tacos",
+        photoUrl: "https://static01.nyt.com/images/2023/06/06/multimedia/11EAT-chorizo-taquitos-btlj/11EAT-chorizo-taquitos-btlj-master768.jpg?w=1280&q=75"
         cooking_time: 60,
         description: "Chorizo taquitos are quick, filling and endlessly customizable.",
         ingredients: "1 tablespoon neutral oil, 1 small onion, 4 flour tortillas, 1/2 pound raw chorizo",
