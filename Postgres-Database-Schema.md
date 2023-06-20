@@ -11,6 +11,7 @@
 + `has_many saved_recipes`
 + `has_many ratings`
 + `has_many notes`
++ `has_many recipes through saved_recipes`
 
 ## `recipes`
 | column name       | data type | details                   |
@@ -25,6 +26,9 @@
 | `category`        | string    | not null                  |
 
 + `has_many notes`
++ `has_many saved_recipes`
++ `has_many users through saved_recipes`
++ `has_many ratings`
   
 ## `notes`
 | column name          | data type | details                        |
@@ -38,7 +42,7 @@
 + `recipe_id` references `recipes`
 + `author_id` references `users`
 + index on `author_id`
-+ `has_one author`
++ `belongs_to author`
 + `belongs_to recipe`
 
 ## `ratings`
