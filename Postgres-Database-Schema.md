@@ -22,7 +22,6 @@
 | `description`     | text      | not null                  |
 | `ingredients`     | text      | not null                  |
 | `preparation`     | text      | not null                  |
-| `difficulty`      | string    | not null                  |
 | `category`        | string    | not null                  |
 
 + `has_many notes`
