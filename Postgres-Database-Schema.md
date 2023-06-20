@@ -10,6 +10,7 @@
 + index on `session_token, unique: true`
 + `has_many saved_recipes`
 + `has_many ratings`
++ `has_many notes`
 
 ## `recipes`
 | column name       | data type | details                   |
