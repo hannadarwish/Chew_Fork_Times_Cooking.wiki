@@ -9,7 +9,6 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many saved_recipes`
-+ `belongs_to notes`
 + `has_many ratings`
 
 ## `recipes`
