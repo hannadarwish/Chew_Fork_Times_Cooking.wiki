@@ -19,6 +19,8 @@
 + `GET /api/recipes/:id` - returns recipe
 
 ### `notes`
++ `GET /api/notes`
++ `GET /api/notes/:id`
 + `POST /api/notes` - create a note
 + `PATCH /api/notes/:id` - edit a note
 + `DELETE /api/notes/:id` - remove a note
